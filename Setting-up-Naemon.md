@@ -119,7 +119,7 @@ sudo /opt/puppet-infrastructure/bin/pp_auth.sh setpubkey naemon '<middle-part-of
 sudo puppet agent -t
 ```
 
-After these instructions are followed, you can proceed to the instructions in [this page](https://gitlab.meaningfuldata.eu/operations/it-activities/-/wikis/Using%20Naemon) so that hosts and services can be added.
+After these instructions are followed, you can proceed to the instructions in [this page](https://github.com/ghomem/custom-naemon/wiki/Using-Naemon) so that hosts and services can be added.
 
 **Note:** the second argument of the install_naemon.sh command is the unique part of the Slack webhook URL that we use for notifications.
 
