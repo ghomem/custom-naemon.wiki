@@ -1,5 +1,3 @@
-[TOC]
-
 # Accessing the system
 
 The web interface of the Naemon monitoring system is only used for reviewing and refreshing the status of the systems and acknowledging alerts.
